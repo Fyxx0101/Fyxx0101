@@ -27,6 +27,7 @@
   | Offensive Security | Corporate pentesting, red teaming, OWASP & PCI DSS assessments |
   | Threat Intelligence | OSINT, threat actor tracking, MITRE ATT&CK mapping |
   | Vulnerability Management | Continuous scanning, prioritization and remediation |
+  | Cloud Security | Secure cloud architecture, IAM, hardening and posture management |
   | GRC & Compliance | ISO 27001, PCI DSS, security governance |
   | Automation & AI | Security automation and AI integration in SOC workflows |
 
@@ -43,6 +44,9 @@
     <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
     <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
     <img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite" />
+    <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS" />
+    <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure" />
+    <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud" />
   </div>
 
   ---
