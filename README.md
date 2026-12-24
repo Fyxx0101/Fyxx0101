@@ -5,7 +5,7 @@
   ### Security Information Engineer | Pentester | Threat Intelligence & Vulnerability Manager | GRC
 
   <img src="https://img.shields.io/badge/Role-Cybersecurity-0A66C2?style=for-the-badge&logo=hackthebox&logoColor=white" alt="Cybersecurity" />
-  <img src="https://img.shields.io/badge/Focus-Cloud%20Security-1f6feb?style=for-the-badge&logo=icloud&logoColor=white" alt="Cloud Security" />
+    <img src="https://img.shields.io/badge/Focus-Purple%20Team-6e40c9?style=for-the-badge&logo=hackthebox&logoColor=white" alt="Purple Team" />
   <img src="https://img.shields.io/badge/Building-Ravenhold%20Security-6e40c9?style=for-the-badge&logo=shieldsdotio&logoColor=white" alt="Ravenhold Security" />
 
   </div>
